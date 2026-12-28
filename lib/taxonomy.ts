@@ -4,7 +4,8 @@ export type SeccionSlug =
   | "hiperlocal"
   | "legislacion-y-politica"
   | "perfil-comprador-vendedor"
-  | "herramientas-y-data";
+  | "herramientas-y-data"
+  | "comercial-news";
 
 export interface Seccion {
   slug: SeccionSlug;
@@ -56,6 +57,14 @@ export const SECCIONES: Record<SeccionSlug, Seccion> = {
     descripcion:
       "Contenido evergreen: glosarios, cómo leer un reporte y marcos prácticos para el día a día del agente.",
     fuentePrincipal: "Elaboración propia sobre datos de las fuentes",
+  },
+  "comercial-news": {
+    slug: "comercial-news",
+    nombre: "Comercial News",
+    descripcion:
+      "Oficinas, apartamentos, retail e industrial: nuevos desarrollos, permisos y licencias comerciales en Austin y su área metropolitana, para agentes de bienes raíces comerciales.",
+    fuentePrincipal:
+      "Austin Business Journal, The Real Deal Texas, Community Impact, CBRE, CoStar, TDLR, Cushman & Wakefield, Newmark",
   },
 };
 
@@ -191,6 +200,41 @@ export const FUENTES: Record<string, Fuente> = {
     url: "https://www.cushmanwakefield.com/en/united-states/insights/us-marketbeats/austin-marketbeats",
     tipo: "primaria",
     descripcion: "Reportes trimestrales MarketBeat de mercado comercial y multifamiliar de Austin.",
+  },
+  "austin-business-journal": {
+    slug: "austin-business-journal",
+    nombre: "Austin Business Journal",
+    url: "https://www.bizjournals.com/austin/news/commercial-real-estate",
+    tipo: "periodistica",
+    descripcion: "Cobertura periodística de bienes raíces comerciales, arrendamientos y desarrollos en el área metro de Austin.",
+  },
+  cbre: {
+    slug: "cbre",
+    nombre: "CBRE",
+    url: "https://www.cbre.com/offices/corporate/austin",
+    tipo: "primaria",
+    descripcion: "Comunicados y reportes de mercado comercial de Austin: oficinas, industrial, retail y multifamiliar.",
+  },
+  costar: {
+    slug: "costar",
+    nombre: "CoStar",
+    url: "https://www.costar.com/",
+    tipo: "periodistica",
+    descripcion: "Noticias y datos de mercado de bienes raíces comerciales.",
+  },
+  tdlr: {
+    slug: "tdlr",
+    nombre: "Texas Department of Licensing and Regulation (TDLR)",
+    url: "https://www.tdlr.texas.gov/TABS/Search/",
+    tipo: "primaria",
+    descripcion: "Registro estatal de proyectos de construcción comercial (TABS): costo estimado, tamaño y fechas de obra.",
+  },
+  statesman: {
+    slug: "statesman",
+    nombre: "Austin American-Statesman",
+    url: "https://www.statesman.com/business/real-estate/",
+    tipo: "periodistica",
+    descripcion: "Cobertura periodística de desarrollo, zonificación y bienes raíces en el área metro de Austin.",
   },
 };
 
