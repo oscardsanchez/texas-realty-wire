@@ -42,6 +42,12 @@ const SECCIONES_EN: Record<SeccionSlug, { nombre: string; descripcion: string; f
       "Evergreen content: glossaries, how to read a report and practical frameworks for the agent's day-to-day work.",
     fuentePrincipal: "Our own analysis of source data",
   },
+  "comercial-news": {
+    nombre: "Commercial News",
+    descripcion:
+      "Offices, apartments, retail and industrial: new developments, permits and commercial licenses in Austin and its metro area, for commercial real estate agents.",
+    fuentePrincipal: SECCIONES["comercial-news"].fuentePrincipal,
+  },
 };
 
 const CIUDADES_EN: Record<CiudadSlug, string> = {

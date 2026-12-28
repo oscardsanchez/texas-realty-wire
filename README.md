@@ -42,7 +42,8 @@ resumen: "1-2 líneas para las tarjetas de preview del home y el listado."
 
 **Valores válidos de `seccion`** (deben coincidir exactamente):
 `pulso-del-mercado`, `movimientos-corporativos`, `hiperlocal`,
-`legislacion-y-politica`, `perfil-comprador-vendedor`, `herramientas-y-data`.
+`legislacion-y-politica`, `perfil-comprador-vendedor`, `herramientas-y-data`,
+`comercial-news`.
 
 **Valores válidos de `fuente_principal`**:
 `trerc`, `texas-realtors`, `the-real-deal`, `community-impact`, `redfin`, `realtor-com`,

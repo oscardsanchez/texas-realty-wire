@@ -4,7 +4,8 @@ export type SeccionSlug =
   | "hiperlocal"
   | "legislacion-y-politica"
   | "perfil-comprador-vendedor"
-  | "herramientas-y-data";
+  | "herramientas-y-data"
+  | "comercial-news";
 
 export interface Seccion {
   slug: SeccionSlug;
@@ -56,6 +57,13 @@ export const SECCIONES: Record<SeccionSlug, Seccion> = {
     descripcion:
       "Contenido evergreen: glosarios, cómo leer un reporte y marcos prácticos para el día a día del agente.",
     fuentePrincipal: "Elaboración propia sobre datos de las fuentes",
+  },
+  "comercial-news": {
+    slug: "comercial-news",
+    nombre: "Comercial News",
+    descripcion:
+      "Oficinas, apartamentos, retail e industrial: nuevos desarrollos, permisos y licencias comerciales en Austin y su área metropolitana, para agentes de bienes raíces comerciales.",
+    fuentePrincipal: "The Real Deal Texas, Community Impact, Yardi Matrix, Newmark, Cushman & Wakefield",
   },
 };
 
